@@ -18,14 +18,14 @@ Looking for an **apprenticeship (alternance) from September 2027**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/vlille-dark.svg">
-  <img src="assets/vlille-light.svg" width="100%" alt="Actual and predicted hourly bike departures at 10 stations, 20 to 23 April 2025">
+  <img src="assets/vlille-light.svg" width="100%" alt="Actual and predicted hourly bike departures at 10 stations, 19 to 23 April 2025">
 </picture>
 
 ### V'Lille: how many bikes will leave this station in the next hour?
 
-Hourly demand forecasting for Lille's bike-share network, from 200,000 real trips and weather data. On days the model had never seen, it is off by 2.4 trips per station and hour on average, against 2.6 for a weekly baseline: **8% less error**. One day with almost no recorded trips is left out. The data covers three weeks, so this is a first result.
+Hourly demand forecasting for Lille's bike-share network, from 200,000 real trips and weather data. On days the model had never seen, it is off by 2.4 trips per station and hour on average, against 2.8 for a weekly baseline: **14% less error**. One day with almost no recorded trips is left out. The data covers three weeks, so this is a first result.
 
-Python, pandas, scikit-learn, SQLite, Streamlit
+[**See the code**](https://github.com/Salah-fq/smart-mobility-ai-vlille) · Python, pandas, scikit-learn, SQLite, Streamlit
 
 <br>
 
