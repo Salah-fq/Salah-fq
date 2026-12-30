@@ -29,6 +29,14 @@ Hourly demand forecasting for Lille's bike-share network, from 200,000 real trip
 
 <br>
 
+### SupplyMind: how much could we sell over the next 28 days?
+
+Daily sales forecasts for 50 food products in one Walmart store, each with a low and a high bound. On eight weeks kept out of model selection, the forecast error is **8% lower** than a seasonal baseline, and **88.6% of actual sales stay at or below the high bound**, for a target of 90%. The central forecast still runs about 13% too low. Next step: simulate stock and turn the forecasts into orders under a budget.
+
+[**See the code**](https://github.com/Salah-fq/SupplyMind) · Python, pandas, LightGBM, Parquet, pytest
+
+<br>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -55,8 +63,6 @@ Python, FastAPI, PostgreSQL, React, Docker
 </td>
 </tr>
 </table>
-
-**In progress:** [SupplyMind](https://github.com/Salah-fq/SupplyMind), 28-day demand forecasts with uncertainty, turned into stock orders under a budget.
 
 <br>
 
