@@ -29,9 +29,14 @@ Hourly demand forecasting for Lille's bike-share network, from 200,000 real trip
 
 <br>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/supplymind-dark.svg">
+  <img src="assets/supplymind-light.svg" width="100%" alt="Daily sales and forecast range of the best-selling product over two 28-day tests, 28 March to 22 May 2016. Sales passed the high bound on 8 days of 56">
+</picture>
+
 ### SupplyMind: how much could we sell over the next 28 days?
 
-Daily sales forecasts for 50 food products in one Walmart store, each with a low and a high bound. I froze every choice before each of two 28-day tests. **The high bound covered 92.5%, then 88.9% of actual sales**, for a target of 90%, against 81% and 83% for a simple baseline. The central forecast matched its baseline in the first test and had 7% less error in the second, where it still ran 12% too low.
+Daily sales forecasts for 50 food products in one Walmart store, each with a low and a high bound. I froze every choice before each of two 28-day tests. **The high bound covered 92.5%, then 88.9% of actual sales**, for a target of 90%, against 81% and 83% for a simple baseline. The central forecast matched its baseline in the first test and had 7% less error in the second, where it still ran 12% too low. The chart shows the best-selling of the 50 products, where sales stayed under the high bound on 48 of 56 days.
 
 I also tested whether these forecasts lead to better orders, in a stock simulation with assumed costs and delivery times: no proven gain over a simple rule based on past sales.
 
