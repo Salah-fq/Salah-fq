@@ -31,9 +31,9 @@ Hourly demand forecasting for Lille's bike-share network, from 200,000 real trip
 
 ### SupplyMind: how much could we sell over the next 28 days?
 
-Daily sales forecasts for 50 food products in one Walmart store, each with a low and a high bound. I froze every choice, then ran one final test on 28 unseen days: **92.5% of actual sales stayed at or below the high bound**, for a target of 90%, against 81% for a simple baseline. The central forecast only matched its baseline, mostly because the model kept predicting sales for a product that had stopped selling.
+Daily sales forecasts for 50 food products in one Walmart store, each with a low and a high bound. I froze every choice before each of two 28-day tests. **The high bound covered 92.5%, then 88.9% of actual sales**, for a target of 90%, against 81% and 83% for a simple baseline. The central forecast matched its baseline in the first test and had 7% less error in the second, where it still ran 12% too low.
 
-I also tested whether these forecasts lead to better orders, in a stock simulation with assumed costs and delivery times: no proven gain over a simple rule based on past sales. Next step: detect products that stop selling, then check the fix on new days.
+I also tested whether these forecasts lead to better orders, in a stock simulation with assumed costs and delivery times: no proven gain over a simple rule based on past sales.
 
 [**See the code**](https://github.com/Salah-fq/SupplyMind) · Python, pandas, LightGBM, Parquet, pytest
 
