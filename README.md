@@ -18,14 +18,16 @@ Looking for an **apprenticeship (alternance) from September 2027**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/vlille-dark.svg">
-  <img src="assets/vlille-light.svg" width="100%" alt="Actual and predicted hourly bike departures at 10 stations, 19 to 23 April 2025">
+  <img src="assets/vlille-light.svg" width="100%" alt="Actual and predicted hourly bike departures for the whole network, 9 to 15 November 2026">
 </picture>
 
-### V'Lille: how many bikes will leave this station in the next hour?
+### V'Lille: how many bikes will leave each station in the next hour?
 
-Hourly demand forecasting for Lille's bike-share network, from 200,000 real trips and weather data. On days the model had never seen, it is off by 2.4 trips per station and hour on average, against 2.8 for a weekly baseline: **14% less error**. One day with almost no recorded trips is left out. The data covers three weeks, so this is a first result.
+Hourly demand forecasts for Lille's bike-share network, learned from 5.3 million public trips, weather and holidays. On a final 90-day test across 267 stations, the model made **24% less error than reusing last week's figures**, and 16% less than a four-week average. Retrained month by month, it beat both in all 12 months tested. The chart shows the last week of the 90-day test.
 
-[**See the code**](https://github.com/Salah-fq/smart-mobility-ai-vlille) · Python, pandas, scikit-learn, SQLite, Streamlit
+Trips are published about six weeks late, so this is a test on the past. To forecast live, I now record every station every ten minutes. Simple one-hour forecasts are already scored in public, and a model will follow once there is enough data.
+
+[**Live map**](https://salah-fq.github.io/smart-mobility-ai-vlille/) · [**Scoreboard**](https://salah-fq.github.io/smart-mobility-ai-vlille/scores.html) · [**See the code**](https://github.com/Salah-fq/smart-mobility-ai-vlille) · Python, pandas, scikit-learn, GitHub Actions
 
 <br>
 
